@@ -1,0 +1,4 @@
+Mets ici les 7 fichiers CSV (noms exacts) :
+- books_webscraper.csv, gaaraas_webscraper.csv, dakarauto_webscraper.csv   (bruts, export Web Scraper)
+- books_clean.csv, gaaraas_clean.csv, dakarauto_clean.csv, bulletins_clean.csv   (nettoyés, générés par le notebook)
+Tu peux ensuite supprimer ce fichier.
